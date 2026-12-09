@@ -14,7 +14,12 @@ Vyžaduje JDK 21. Maven Wrapper stáhne správnou verzi Mavenu.
 ```sh
 curl -fsS http://localhost:8080/api/greeting
 # {"message":"Ahoj!"}
+
+curl -fsS 'http://localhost:8080/api/greeting?name=Jana'
+# {"message":"Ahoj, Jana!"}
 ```
+
+Je-li parametr `name` uvedený, musí mít 1 až 50 znaků. Jinak endpoint vrátí HTTP `400`.
 
 ## První úkol pro agenta
 
